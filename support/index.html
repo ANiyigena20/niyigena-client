@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support · Niyigena Client</title>
+<meta name="theme-color" content="#070b14">
+<link rel="icon" href="../icon.png">
+<style>
+  body { margin: 0; background: #070b14; color: #e8eefc; font: 16px/1.65 "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
+  a { color: #60a5fa; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px 70px; }
+  header { display: flex; align-items: center; gap: 10px; padding: 20px 0 8px; font-weight: 700; }
+  header a { display: flex; align-items: center; gap: 10px; color: #e8eefc; text-decoration: none; }
+  header img { width: 32px; height: 32px; }
+  h1 { font-size: 34px; line-height: 1.15; margin: 26px 0 6px; letter-spacing: -.02em; }
+  h2 { font-size: 20px; margin: 34px 0 8px; }
+  .muted { color: #8a9bbd; }
+  .card { background: #0e1626; border: 1px solid #1f2b44; border-radius: 14px; padding: 16px 18px; margin: 14px 0; }
+  li { margin: 6px 0; }
+  code { background: #131d31; border: 1px solid #2a3a5a; border-radius: 6px; padding: 1px 6px; font-family: Consolas, ui-monospace, monospace; }
+</style>
+</head>
+<body><div class="wrap">
+<header><a href="../"><img src="../icon.png" alt=""><span>Niyigena Client</span></a></header><h1>Help &amp; support</h1>
+<p class="muted">Niyigena Client for Windows and the Niyigena app for iPhone and iPad.</p>
+
+<h2>Connect your iPhone to your cameras</h2>
+<ol>
+  <li>On the camera server PC, open <b>Niyigena Client → Configuration → Phone &amp; Remote Access</b>. You see a 6-character <b>connection code</b> (like <code>ABC-123</code>) and the server's addresses.</li>
+  <li>In the Niyigena app tap <b>+</b>, type the code and tap <b>Add</b>.</li>
+  <li>Sign in with your username (or email) and password from the camera server.</li>
+  <li>When the iPhone asks to find devices on your local network, tap <b>Allow</b>.</li>
+</ol>
+
+<h2>Watching from anywhere (4G/5G or another Wi-Fi)</h2>
+<ul>
+  <li><b>Tailscale:</b> install the free Tailscale app on the server PC and on the phone, signed in to the same account. Then add the server's Tailscale address (starts with <code>100.</code>).</li>
+  <li><b>Niyigena Cloud:</b> if your installer gave you a Niyigena Cloud address, add that address in the app and sign in with your cloud email.</li>
+</ul>
+
+<h2>Common problems</h2>
+<div class="card"><b>"Can't reach the server"</b> — check the server PC is on and Niyigena Client is open; check the phone is on the same Wi-Fi, or that Tailscale is switched on; check <b>Settings → Privacy &amp; Security → Local Network → Niyigena</b> is on.</div>
+<div class="card"><b>Forgot your password or username</b> — ask an administrator to reset it in Configuration → Users. Administrators: on the server PC click <b>Forgot password or username?</b> on the sign-in screen.</div>
+<div class="card"><b>Saving a clip or snapshot</b> — tap download in the app, then choose <b>Save Video</b> or <b>Save Image</b> in the share sheet.</div>
+
+<h2>Get the camera server</h2>
+<p>The camera server runs on a Windows PC: <a href="../">download Niyigena Client for Windows</a>.</p>
+
+<h2>Contact</h2>
+<p>Email: <a href="mailto:alexanderniyigena10@gmail.com">alexanderniyigena10@gmail.com</a></p>
+<p class="muted">Please include the app version (iPhone: Settings in the app; Windows: bottom-left of the Configuration screen) and what you see on screen.</p>
+</div></body></html>
